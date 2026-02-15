@@ -3,12 +3,12 @@ import { StarIcon } from "./Icons";
 
 export function Reviews() {
   return (
-    <section id="reviews" style={{ background: "#F5E6D3", padding: "100px 24px" }}>
+    <section id="reviews" style={{ background: "#F0EBE3", padding: "100px 24px" }}>
       <div style={{ maxWidth: 1000, margin: "0 auto" }}>
         <div style={{ textAlign: "center", marginBottom: 56 }}>
           <span
             style={{
-              color: "#C19A6B",
+              color: "#A67C52",
               fontSize: 13,
               fontWeight: 600,
               letterSpacing: 3,
@@ -44,10 +44,10 @@ export function Reviews() {
                 background: "#fff",
                 borderRadius: 16,
                 padding: 32,
-                boxShadow: "0 2px 20px rgba(45,31,20,0.06)",
+                boxShadow: "0 2px 20px rgba(45,31,20,0.08)",
               }}
             >
-              <div style={{ display: "flex", gap: 2, marginBottom: 16, color: "#C19A6B" }}>
+              <div style={{ display: "flex", gap: 2, marginBottom: 16, color: "#A67C52" }}>
                 {[...Array(r.rating)].map((_, i) => (
                   <StarIcon key={i} />
                 ))}

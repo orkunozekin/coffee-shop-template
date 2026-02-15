@@ -3,7 +3,7 @@ export function OrderBanner() {
     <section
       id="order"
       style={{
-        background: "#C19A6B",
+        background: "#A67C52",
         padding: "64px 24px",
         textAlign: "center",
       }}
@@ -13,7 +13,7 @@ export function OrderBanner() {
           style={{
             fontFamily: "'Georgia', serif",
             fontSize: 36,
-            color: "#1a1210",
+            color: "#2d1f14",
             margin: "0 0 16px",
             fontWeight: 700,
           }}
@@ -28,7 +28,7 @@ export function OrderBanner() {
           style={{
             display: "inline-block",
             background: "#2d1f14",
-            color: "#F5E6D3",
+            color: "#FAF7F2",
             padding: "16px 40px",
             borderRadius: 8,
             textDecoration: "none",

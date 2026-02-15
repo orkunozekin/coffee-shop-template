@@ -33,7 +33,7 @@ export function Navbar({ activeSection }) {
   const links = ["Home", "Menu", "About", "Reviews", "Contact"];
 
   const linkStyle = (l) => ({
-    color: activeSection === l.toLowerCase() ? "#C19A6B" : "#F5E6D3",
+    color: activeSection === l.toLowerCase() ? "#A67C52" : "#2d1f14",
     textDecoration: "none",
     fontSize: 14,
     fontWeight: 500,
@@ -42,14 +42,14 @@ export function Navbar({ activeSection }) {
     transition: "color 0.2s",
     borderBottom:
       activeSection === l.toLowerCase()
-        ? "2px solid #C19A6B"
+        ? "2px solid #A67C52"
         : "2px solid transparent",
     paddingBottom: 4,
   });
 
   const orderButtonStyle = {
-    background: "#C19A6B",
-    color: "#1a1a1a",
+    background: "#A67C52",
+    color: "#FAF7F2",
     padding: "10px 24px",
     borderRadius: 6,
     textDecoration: "none",
@@ -68,10 +68,10 @@ export function Navbar({ activeSection }) {
         left: 0,
         right: 0,
         zIndex: 100,
-        background: scrolled || mobileOpen ? "rgba(36,28,21,0.97)" : "transparent",
+        background: scrolled || mobileOpen ? "rgba(250,247,242,0.97)" : "transparent",
         backdropFilter: scrolled || mobileOpen ? "blur(10px)" : "none",
         transition: "background 0.3s ease, backdrop-filter 0.3s ease",
-        borderBottom: scrolled || mobileOpen ? "1px solid rgba(193,154,107,0.2)" : "none",
+        borderBottom: scrolled || mobileOpen ? "1px solid rgba(45,31,20,0.1)" : "none",
       }}
     >
       <div
@@ -92,7 +92,7 @@ export function Navbar({ activeSection }) {
               fontFamily: "'Georgia', serif",
               fontSize: 22,
               fontWeight: 700,
-              color: "#F5E6D3",
+              color: "#2d1f14",
               letterSpacing: 1,
             }}
           >
@@ -134,13 +134,13 @@ export function Navbar({ activeSection }) {
               padding: 0,
               border: "none",
               background: "transparent",
-              color: "#F5E6D3",
+              color: "#2d1f14",
               cursor: "pointer",
               borderRadius: 8,
               transition: "color 0.2s, background 0.2s",
             }}
             onMouseEnter={(e) => {
-              e.currentTarget.style.background = "rgba(193,154,107,0.15)";
+              e.currentTarget.style.background = "rgba(166,124,82,0.15)";
             }}
             onMouseLeave={(e) => {
               e.currentTarget.style.background = "transparent";
@@ -168,7 +168,7 @@ export function Navbar({ activeSection }) {
             display: "flex",
             flexDirection: "column",
             gap: 8,
-            borderTop: "1px solid rgba(193,154,107,0.15)",
+            borderTop: "1px solid rgba(45,31,20,0.1)",
             paddingTop: 16,
           }}
         >
@@ -184,7 +184,7 @@ export function Navbar({ activeSection }) {
                 borderBottom: "none",
                 borderLeft:
                   activeSection === l.toLowerCase()
-                    ? "3px solid #C19A6B"
+                    ? "3px solid #A67C52"
                     : "3px solid transparent",
                 paddingLeft: 12,
               }}

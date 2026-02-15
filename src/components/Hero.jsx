@@ -10,7 +10,7 @@ export function Hero() {
         display: "flex",
         alignItems: "center",
         justifyContent: "center",
-        background: "linear-gradient(135deg, #1a1210 0%, #2d1f14 40%, #3d2b1a 100%)",
+        background: "linear-gradient(135deg, #FAF7F2 0%, #F0EBE3 50%, #EDE8E0 100%)",
         position: "relative",
         overflow: "hidden",
         textAlign: "center",
@@ -24,7 +24,7 @@ export function Hero() {
           width: 400,
           height: 400,
           borderRadius: "50%",
-          background: "rgba(193,154,107,0.06)",
+          background: "rgba(166,124,82,0.08)",
         }}
       />
       <div
@@ -35,7 +35,7 @@ export function Hero() {
           width: 300,
           height: 300,
           borderRadius: "50%",
-          background: "rgba(193,154,107,0.04)",
+          background: "rgba(166,124,82,0.06)",
         }}
       />
 
@@ -45,7 +45,7 @@ export function Hero() {
             display: "inline-flex",
             alignItems: "center",
             gap: 8,
-            background: "rgba(193,154,107,0.15)",
+            background: "rgba(166,124,82,0.12)",
             padding: "8px 20px",
             borderRadius: 50,
             marginBottom: 32,
@@ -54,7 +54,7 @@ export function Hero() {
           <CoffeeIcon />
           <span
             style={{
-              color: "#C19A6B",
+              color: "#A67C52",
               fontSize: 13,
               fontWeight: 600,
               letterSpacing: 2,
@@ -69,7 +69,7 @@ export function Hero() {
           style={{
             fontFamily: "'Georgia', serif",
             fontSize: "clamp(40px, 7vw, 72px)",
-            color: "#F5E6D3",
+            color: "#2d1f14",
             fontWeight: 700,
             lineHeight: 1.1,
             margin: "0 0 24px",
@@ -77,12 +77,12 @@ export function Hero() {
         >
           Where Every Cup
           <br />
-          <span style={{ color: "#C19A6B" }}>Tells a Story</span>
+          <span style={{ color: "#A67C52" }}>Tells a Story</span>
         </h1>
 
         <p
           style={{
-            color: "#a89279",
+            color: "#5c4f42",
             fontSize: 18,
             lineHeight: 1.7,
             margin: "0 0 40px",
@@ -99,8 +99,8 @@ export function Hero() {
           <a
             href="#menu"
             style={{
-              background: "#C19A6B",
-              color: "#1a1a1a",
+            background: "#A67C52",
+            color: "#FAF7F2",
               padding: "16px 36px",
               borderRadius: 8,
               textDecoration: "none",
@@ -114,8 +114,8 @@ export function Hero() {
           <a
             href="#contact"
             style={{
-              border: "2px solid rgba(193,154,107,0.4)",
-              color: "#C19A6B",
+              border: "2px solid rgba(166,124,82,0.5)",
+              color: "#A67C52",
               padding: "16px 36px",
               borderRadius: 8,
               textDecoration: "none",
@@ -145,7 +145,7 @@ export function Hero() {
             <div key={s.l}>
               <div
                 style={{
-                  color: "#F5E6D3",
+                  color: "#2d1f14",
                   fontSize: 28,
                   fontWeight: 700,
                   fontFamily: "'Georgia', serif",
@@ -155,7 +155,7 @@ export function Hero() {
               </div>
               <div
                 style={{
-                  color: "#8a7560",
+                  color: "#6b5b4a",
                   fontSize: 12,
                   letterSpacing: 2,
                   textTransform: "uppercase",

@@ -6,12 +6,12 @@ export function Menu() {
   const categories = Object.keys(menuData);
 
   return (
-    <section id="menu" style={{ background: "#F5E6D3", padding: "100px 24px" }}>
+    <section id="menu" style={{ background: "#F0EBE3", padding: "100px 24px" }}>
       <div style={{ maxWidth: 900, margin: "0 auto" }}>
         <div style={{ textAlign: "center", marginBottom: 56 }}>
           <span
             style={{
-              color: "#C19A6B",
+              color: "#A67C52",
               fontSize: 13,
               fontWeight: 600,
               letterSpacing: 3,
@@ -58,8 +58,8 @@ export function Menu() {
                 fontWeight: 600,
                 fontSize: 14,
                 letterSpacing: 0.5,
-                background: activeTab === cat ? "#2d1f14" : "rgba(45,31,20,0.08)",
-                color: activeTab === cat ? "#F5E6D3" : "#6b5b4a",
+                background: activeTab === cat ? "#2d1f14" : "rgba(45,31,20,0.06)",
+                color: activeTab === cat ? "#FAF7F2" : "#5c4f42",
                 transition: "all 0.25s ease",
               }}
             >
@@ -77,7 +77,7 @@ export function Menu() {
                 justifyContent: "space-between",
                 alignItems: "center",
                 padding: "20px 24px",
-                background: i % 2 === 0 ? "rgba(255,255,255,0.6)" : "transparent",
+                background: i % 2 === 0 ? "rgba(255,255,255,0.7)" : "transparent",
                 borderRadius: 10,
                 transition: "background 0.2s",
               }}
@@ -100,8 +100,8 @@ export function Menu() {
                       style={{
                         fontSize: 11,
                         fontWeight: 600,
-                        color: "#C19A6B",
-                        background: "rgba(193,154,107,0.15)",
+                        color: "#A67C52",
+                        background: "rgba(166,124,82,0.15)",
                         padding: "3px 10px",
                         borderRadius: 50,
                         letterSpacing: 0.5,
@@ -111,7 +111,7 @@ export function Menu() {
                     </span>
                   ))}
                 </div>
-                <span style={{ color: "#8a7560", fontSize: 14 }}>{item.desc}</span>
+                <span style={{ color: "#5c4f42", fontSize: 14 }}>{item.desc}</span>
               </div>
               <span
                 style={{
@@ -129,7 +129,7 @@ export function Menu() {
         </div>
 
         <div style={{ textAlign: "center", marginTop: 40 }}>
-          <p style={{ color: "#8a7560", fontSize: 13, fontStyle: "italic" }}>
+          <p style={{ color: "#6b5b4a", fontSize: 13, fontStyle: "italic" }}>
             Oat, almond, and coconut milk available · Ask about our seasonal specials
           </p>
         </div>

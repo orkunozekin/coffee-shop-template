@@ -37,8 +37,8 @@ export default function App() {
         fontFamily: "-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
         margin: 0,
         padding: 0,
-        background: "#1a1210",
-        color: "#F5E6D3",
+        background: "#FAF7F2",
+        color: "#2d1f14",
         overflowX: "hidden",
       }}
     >
