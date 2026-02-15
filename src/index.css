@@ -33,6 +33,14 @@ body {
   min-height: 100vh;
 }
 
+/* Push hero content below fixed navbar on mobile */
+@media (max-width: 768px) {
+  .hero-section {
+    padding-top: 40px;
+    box-sizing: border-box;
+  }
+}
+
 h1 {
   font-size: 3.2em;
   line-height: 1.1;
